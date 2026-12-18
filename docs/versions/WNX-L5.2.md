@@ -1,4 +1,4 @@
-![FRAME WNX-L5.2 与软件 1.0.10 更新总览](https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/frame-wnx-l5.2-hero.png)
+![FRAME WNX-L5.2 更新总览](https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/frame-wnx-l5.2-hero.png)
 
 # FRAME · WNX-L5.2
 
@@ -8,22 +8,22 @@
   <a href="https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WN3.md"><img src="https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/version-wn3.svg" alt="WN3 · 历史版本" height="32"></a>
 </p>
 
-**WNX-L5.2 固件 · Android FRAME 1.0.10（153）；其他平台151。** iOS继续通过原TestFlight公测链接查看可用版本。
+**WNX-L5.2 固件 · FRAME 1.0.11（157）**。iOS 通过原 TestFlight 公测链接分发，可用版本以 TestFlight 为准。
 
 ## 下载
 
 | 平台 | 下载 | 要求 |
 | :-- | :-- | :-- |
 | GR II固件 | [FRAME-GR2-WNX-L5.2-Firmware.zip](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/FRAME-GR2-WNX-L5.2-Firmware.zip) | RICOH GR II |
-| Android通用版 | [FRAME-Android-1.0.10-153.apk](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/FRAME-Android-1.0.10-153.apk) | Android 8.0及以上 |
-| Android ARM64 | [FRAME-Android-arm64-1.0.10-153.apk](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/FRAME-Android-arm64-1.0.10-153.apk) | 可选较小安装包 |
-| Mac · Apple Silicon | [FRAME-macOS-1.0.10-151-arm64.dmg](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/FRAME-macOS-1.0.10-151-arm64.dmg) | macOS 13及以上 |
-| Mac · Intel | [FRAME-macOS-1.0.10-151-x64.dmg](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/FRAME-macOS-1.0.10-151-x64.dmg) | macOS 13及以上 |
-| Windows安装版 | [FRAME-Windows-1.0.10-151-Setup.exe](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/FRAME-Windows-1.0.10-151-Setup.exe) | Windows 10/11 x64 |
-| Windows便携版 | [FRAME-Windows-x64-1.0.10-151.zip](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/FRAME-Windows-x64-1.0.10-151.zip) | 完整解压后运行 |
+| Android通用版 | [FRAME-Android-1.0.11-157.apk](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-Android-1.0.11-157.apk) | Android 8.0及以上 |
+| Android ARM64 | [FRAME-Android-arm64-1.0.11-157.apk](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-Android-arm64-1.0.11-157.apk) | 可选较小安装包 |
+| Mac · Apple Silicon | [FRAME-macOS-1.0.11-157-arm64.dmg](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-macOS-1.0.11-157-arm64.dmg) | macOS 13及以上 |
+| Mac · Intel | [FRAME-macOS-1.0.11-157-x64.dmg](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-macOS-1.0.11-157-x64.dmg) | macOS 13及以上 |
+| Windows安装版 | [FRAME-Windows-1.0.11-157-Setup.exe](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-Windows-1.0.11-157-Setup.exe) | Windows 10/11 x64 |
+| Windows便携版 | [FRAME-Windows-x64-1.0.11-157.zip](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-Windows-x64-1.0.11-157.zip) | 完整解压后运行 |
 | iPhone / iPad | [TestFlight公测](https://testflight.apple.com/join/UHu8JxZn) · 查看可用公测版本 | iOS / iPadOS 16及以上 |
 
-[GitHub发行版](https://github.com/Lyle-xub/FRAME-GR2/releases/tag/v1.0.10) · [GitCode国内下载](https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/v1.0.10) · [SHA-256校验](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/SHA256SUMS.txt)
+[GitHub发行版](https://github.com/Lyle-xub/FRAME-GR2/releases/tag/v1.0.11) · [GitCode国内下载](https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/v1.0.11) · [软件 SHA-256 校验](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/SHA256SUMS.txt)
 
 ## WNX-L5.2：相对 WNX-L3 新增功能
 
@@ -38,18 +38,13 @@
 - **全照片格式 Live 拍摄**：RAW、RAW+JPEG 与 L/M/S/XS JPEG 均可用机身已绑定按键或 App 拍摄 Live；拍摄后恢复原格式及当前参数，支持各 MY 档位独立绑定。
 - **原生日期／时间水印修复**：修复裁切画面中的数字和冒号字模错位，覆盖常用及自定义比例。
 
-## FRAME 1.0.10：软件功能更新
+## FRAME 1.0.11 软件更新
 
-- **Android 152 边框保存修复**：修复调整边框后保存照片误报“边框照片文件不属于应用临时目录”；正确接收应用私有临时文件，保留保存尺寸与清理机制。
-- **Android 153 稳定性更新**。修复部分机型打开「边框与水印」时的闪退，改善连接相机 Wi-Fi 后的握手重试。连接失败时显示失败阶段和诊断编号，应用启动后自动检查软件更新。
-
-- **实时预览**：自定义比例按实际画幅显示遮罩；支持各拍摄比例下点击对焦与对焦框、裁切焦距切换，以及更清晰的白平衡、测光、连拍和尺寸读数。
-- **取景时切换与调节滤镜**：支持滤镜切换、自定滤镜参数预览和确认写入；机身更换滤镜或调整参数后同步显示。可直接在 App 中拍摄照片和 Live。
-- **照片与 Live 编辑**：滤镜、调色、裁切、旋转和边框可用于本地照片与 Live Photo，封面和动态一起保留效果；新增更多边框和自有水印编辑方式。
-- **高糊低保、诺基亚**：新增两款质感滤镜，按色彩、清晰、光晕、紫边和颗粒分组调节；色彩组仅调整强度。JPEG 效果默认关闭，开启时提示仅保存后生效；诺基亚默认模糊 2.0‰、颗粒大小 1.2‰。
-- **滤镜库与编辑页**：统一新建滤镜的默认图标，优化名称、图标来源和参考图的编辑布局。
-- **界面与连接体验**：改善白色模式可读性；连接后先识别完整功能，再开放入口；未适配的固件功能明确显示为不可用。
-- **相册、传输与保存**：改善照片浏览、Live 播放与导出、拟合和大图保存的稳定性，完善进度、取消及失败反馈；保存保留原尺寸。
+- 加快相机连接，已识别的功能可先使用。
+- 加快照片目录和缩略图加载，拍摄日期与 Live Photo 标记在后台补全。
+- 优化 Live Photo 导出校验，避免误存为普通视频。
+- 改善 iOS 滤镜拟合的稳定性，支持中断后恢复。
+- 新增连接和照片加载耗时记录，方便排查问题。
 
 ## 安装与更新
 

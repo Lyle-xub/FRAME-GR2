@@ -1,92 +1,92 @@
 {
   "schema": 1,
   "channel": "stable",
-  "publishedAt": "2026-11-08T22:40:20.160629+08:00",
+  "publishedAt": "2026-12-18T19:31:24.408263+08:00",
   "platforms": {
     "android": {
-      "version": "1.0.10",
-      "build": 153,
+      "version": "1.0.11",
+      "build": 157,
       "installable": true,
-      "filename": "FRAME-Android-1.0.10-153.apk",
-      "sha256": "e911ca9741f31cd4314769b96133cd407cb4ca19e5ab2c5f1299aa1405fd1046",
-      "size": 234311943,
-      "notes": "- 实时预览：自定义比例按实际画幅显示遮罩；支持各拍摄比例下点击对焦与对焦框、裁切焦距切换，以及更清晰的白平衡、测光、连拍和尺寸读数。\n- 取景时切换与调节滤镜：支持滤镜切换、自定滤镜参数预览和确认写入；机身更换滤镜或调整参数后同步显示。可直接在 App 中拍摄照片和 Live。\n- 照片与 Live 编辑：滤镜、调色、裁切、旋转和边框可用于本地照片与 Live Photo，封面和动态一起保留效果；新增更多边框和自有水印编辑方式。\n- 高糊低保、诺基亚：新增两款质感滤镜，按色彩、清晰、光晕、紫边和颗粒分组调节；色彩组仅调整强度。JPEG 效果默认关闭，开启时提示仅保存后生效；诺基亚默认模糊 2.0‰、颗粒大小 1.2‰。\n- 滤镜库与编辑页：统一新建滤镜的默认图标，优化名称、图标来源和参考图的编辑布局。\n- 界面与连接体验：改善白色模式可读性；连接后先识别完整功能，再开放入口；未适配的固件功能明确显示为不可用。\n- 相册、传输与保存：改善照片浏览、Live 播放与导出、拟合和大图保存的稳定性，完善进度、取消及失败反馈；保存保留原尺寸。\n- Android 152 边框保存修复：修复调整边框后保存照片误报“边框照片文件不属于应用临时目录”；正确接收应用私有临时文件，保留保存尺寸与清理机制。\n- Android 153 稳定性更新。修复部分机型打开「边框与水印」时的闪退，改善连接相机 Wi-Fi 后的握手重试。连接失败时显示失败阶段和诊断编号，应用启动后自动检查软件更新。\n",
+      "filename": "FRAME-Android-1.0.11-157.apk",
+      "sha256": "496aa9468fff71b0d1a220d050c1bf54c6490b3c8ae0c3c348c6e2b27a518093",
+      "size": 234334495,
+      "notes": "- 加快相机连接，已识别的功能可先使用。\n- 加快照片目录和缩略图加载，拍摄日期与 Live Photo 标记在后台补全。\n- 优化 Live Photo 导出校验，避免误存为普通视频。\n- 新增连接和照片加载耗时记录，方便排查问题。",
       "downloads": [
         {
           "label": "GitCode 下载",
-          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.10/FRAME-Android-1.0.10-153.apk"
+          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.11/FRAME-Android-1.0.11-157.apk"
         },
         {
           "label": "GitHub 下载",
-          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/FRAME-Android-1.0.10-153.apk"
+          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-Android-1.0.11-157.apk"
         }
       ]
     },
     "macos-arm64": {
-      "version": "1.0.10",
-      "build": 151,
+      "version": "1.0.11",
+      "build": 157,
       "installable": true,
-      "filename": "FRAME-macOS-1.0.10-151-arm64.dmg",
-      "sha256": "55645b3a8e2452ccea15682e85d72c488ae7d0c3418f36debea7a1661cab17e7",
-      "size": 209168586,
-      "notes": "- 实时预览：自定义比例按实际画幅显示遮罩；支持各拍摄比例下点击对焦与对焦框、裁切焦距切换，以及更清晰的白平衡、测光、连拍和尺寸读数。\n- 取景时切换与调节滤镜：支持滤镜切换、自定滤镜参数预览和确认写入；机身更换滤镜或调整参数后同步显示。可直接在 App 中拍摄照片和 Live。\n- 照片与 Live 编辑：滤镜、调色、裁切、旋转和边框可用于本地照片与 Live Photo，封面和动态一起保留效果；新增更多边框和自有水印编辑方式。\n- 高糊低保、诺基亚：新增两款质感滤镜，按色彩、清晰、光晕、紫边和颗粒分组调节；色彩组仅调整强度。JPEG 效果默认关闭，开启时提示仅保存后生效；诺基亚默认模糊 2.0‰、颗粒大小 1.2‰。\n- 滤镜库与编辑页：统一新建滤镜的默认图标，优化名称、图标来源和参考图的编辑布局。\n- 界面与连接体验：改善白色模式可读性；连接后先识别完整功能，再开放入口；未适配的固件功能明确显示为不可用。\n- 相册、传输与保存：改善照片浏览、Live 播放与导出、拟合和大图保存的稳定性，完善进度、取消及失败反馈；保存保留原尺寸。",
+      "filename": "FRAME-macOS-1.0.11-157-arm64.dmg",
+      "sha256": "e5e1dd5ce14ecaa466d47d43ef8795e498f244e13a5a986ac4bbf1b21e6f1314",
+      "size": 209199996,
+      "notes": "- 加快相机连接，已识别的功能可先使用。\n- 加快照片目录和缩略图加载，拍摄日期与 Live Photo 标记在后台补全。\n- 优化 Live Photo 导出校验，避免误存为普通视频。\n- 新增连接和照片加载耗时记录，方便排查问题。",
       "downloads": [
         {
           "label": "GitCode 下载",
-          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.10/FRAME-macOS-1.0.10-151-arm64.dmg"
+          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.11/FRAME-macOS-1.0.11-157-arm64.dmg"
         },
         {
           "label": "GitHub 下载",
-          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/FRAME-macOS-1.0.10-151-arm64.dmg"
+          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-macOS-1.0.11-157-arm64.dmg"
         }
       ]
     },
     "windows-x64": {
-      "version": "1.0.10",
-      "build": 151,
+      "version": "1.0.11",
+      "build": 157,
       "installable": true,
-      "filename": "FRAME-Windows-1.0.10-151-Setup.exe",
-      "sha256": "47d194125cbe16ca343730507eba9ff39f2ce0c61633ce8d04d9b488c17a4b39",
-      "size": 215298887,
-      "notes": "- 实时预览：自定义比例按实际画幅显示遮罩；支持各拍摄比例下点击对焦与对焦框、裁切焦距切换，以及更清晰的白平衡、测光、连拍和尺寸读数。\n- 取景时切换与调节滤镜：支持滤镜切换、自定滤镜参数预览和确认写入；机身更换滤镜或调整参数后同步显示。可直接在 App 中拍摄照片和 Live。\n- 照片与 Live 编辑：滤镜、调色、裁切、旋转和边框可用于本地照片与 Live Photo，封面和动态一起保留效果；新增更多边框和自有水印编辑方式。\n- 高糊低保、诺基亚：新增两款质感滤镜，按色彩、清晰、光晕、紫边和颗粒分组调节；色彩组仅调整强度。JPEG 效果默认关闭，开启时提示仅保存后生效；诺基亚默认模糊 2.0‰、颗粒大小 1.2‰。\n- 滤镜库与编辑页：统一新建滤镜的默认图标，优化名称、图标来源和参考图的编辑布局。\n- 界面与连接体验：改善白色模式可读性；连接后先识别完整功能，再开放入口；未适配的固件功能明确显示为不可用。\n- 相册、传输与保存：改善照片浏览、Live 播放与导出、拟合和大图保存的稳定性，完善进度、取消及失败反馈；保存保留原尺寸。",
+      "filename": "FRAME-Windows-1.0.11-157-Setup.exe",
+      "sha256": "442161f2710ff4b432be6a51c01b800ae76e8cc110fefa891b0b7f4b17b95254",
+      "size": 215290300,
+      "notes": "- 加快相机连接，已识别的功能可先使用。\n- 加快照片目录和缩略图加载，拍摄日期与 Live Photo 标记在后台补全。\n- 优化 Live Photo 导出校验，避免误存为普通视频。\n- 新增连接和照片加载耗时记录，方便排查问题。",
       "downloads": [
         {
           "label": "GitCode 下载",
-          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.10/FRAME-Windows-1.0.10-151-Setup.exe"
+          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.11/FRAME-Windows-1.0.11-157-Setup.exe"
         },
         {
           "label": "GitHub 下载",
-          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/FRAME-Windows-1.0.10-151-Setup.exe"
+          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-Windows-1.0.11-157-Setup.exe"
         }
       ]
     },
     "ios": {
-      "version": "1.0.10",
-      "build": 151,
+      "version": "1.0.11",
+      "build": 157,
       "installable": false,
       "message": "iOS请通过原TestFlight公测链接查看可用版本：https://testflight.apple.com/join/UHu8JxZn",
-      "notes": "- 实时预览：自定义比例按实际画幅显示遮罩；支持各拍摄比例下点击对焦与对焦框、裁切焦距切换，以及更清晰的白平衡、测光、连拍和尺寸读数。\n- 取景时切换与调节滤镜：支持滤镜切换、自定滤镜参数预览和确认写入；机身更换滤镜或调整参数后同步显示。可直接在 App 中拍摄照片和 Live。\n- 照片与 Live 编辑：滤镜、调色、裁切、旋转和边框可用于本地照片与 Live Photo，封面和动态一起保留效果；新增更多边框和自有水印编辑方式。\n- 高糊低保、诺基亚：新增两款质感滤镜，按色彩、清晰、光晕、紫边和颗粒分组调节；色彩组仅调整强度。JPEG 效果默认关闭，开启时提示仅保存后生效；诺基亚默认模糊 2.0‰、颗粒大小 1.2‰。\n- 滤镜库与编辑页：统一新建滤镜的默认图标，优化名称、图标来源和参考图的编辑布局。\n- 界面与连接体验：改善白色模式可读性；连接后先识别完整功能，再开放入口；未适配的固件功能明确显示为不可用。\n- 相册、传输与保存：改善照片浏览、Live 播放与导出、拟合和大图保存的稳定性，完善进度、取消及失败反馈；保存保留原尺寸。",
+      "notes": "- 加快相机连接，已识别的功能可先使用。\n- 加快照片目录和缩略图加载，拍摄日期与 Live Photo 标记在后台补全。\n- 优化 Live Photo 导出校验，避免误存为普通视频。\n- 改善 iOS 滤镜拟合的稳定性，支持中断后恢复。\n- 新增连接和照片加载耗时记录，方便排查问题。",
       "downloads": [],
       "filename": null,
       "sha256": null,
       "size": null
     },
     "macos-x64": {
-      "version": "1.0.10",
-      "build": 151,
+      "version": "1.0.11",
+      "build": 157,
       "installable": true,
-      "filename": "FRAME-macOS-1.0.10-151-x64.dmg",
-      "sha256": "4808956d5805f6b873d5c9a54800f8e3cd96a2f4072ade5e7c97bc21f54038fe",
-      "size": 242016680,
-      "notes": "- 实时预览：自定义比例按实际画幅显示遮罩；支持各拍摄比例下点击对焦与对焦框、裁切焦距切换，以及更清晰的白平衡、测光、连拍和尺寸读数。\n- 取景时切换与调节滤镜：支持滤镜切换、自定滤镜参数预览和确认写入；机身更换滤镜或调整参数后同步显示。可直接在 App 中拍摄照片和 Live。\n- 照片与 Live 编辑：滤镜、调色、裁切、旋转和边框可用于本地照片与 Live Photo，封面和动态一起保留效果；新增更多边框和自有水印编辑方式。\n- 高糊低保、诺基亚：新增两款质感滤镜，按色彩、清晰、光晕、紫边和颗粒分组调节；色彩组仅调整强度。JPEG 效果默认关闭，开启时提示仅保存后生效；诺基亚默认模糊 2.0‰、颗粒大小 1.2‰。\n- 滤镜库与编辑页：统一新建滤镜的默认图标，优化名称、图标来源和参考图的编辑布局。\n- 界面与连接体验：改善白色模式可读性；连接后先识别完整功能，再开放入口；未适配的固件功能明确显示为不可用。\n- 相册、传输与保存：改善照片浏览、Live 播放与导出、拟合和大图保存的稳定性，完善进度、取消及失败反馈；保存保留原尺寸。",
+      "filename": "FRAME-macOS-1.0.11-157-x64.dmg",
+      "sha256": "c8edacfebb992e1904c5d34056312ea32274d6c2e7e45b083b5de8cb534a2c62",
+      "size": 242059952,
+      "notes": "- 加快相机连接，已识别的功能可先使用。\n- 加快照片目录和缩略图加载，拍摄日期与 Live Photo 标记在后台补全。\n- 优化 Live Photo 导出校验，避免误存为普通视频。\n- 新增连接和照片加载耗时记录，方便排查问题。",
       "downloads": [
         {
           "label": "GitCode 下载",
-          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.10/FRAME-macOS-1.0.10-151-x64.dmg"
+          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.11/FRAME-macOS-1.0.11-157-x64.dmg"
         },
         {
           "label": "GitHub 下载",
-          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/FRAME-macOS-1.0.10-151-x64.dmg"
+          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-macOS-1.0.11-157-x64.dmg"
         }
       ]
     }
