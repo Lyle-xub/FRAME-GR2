@@ -1,22 +1,33 @@
-# FRAME · WNX-L3 固件
+# FRAME · WNX-L5.3 固件
 
 <p align="center">
-  <a href="https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WNX.md"><img src="https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/version-wnx.svg?v=WNX-L3-20261031" alt="WNX-L3 · 当前版本" height="32"></a>
-  <a href="https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WN3.md"><img src="https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/version-wn3.svg?v=WNX-L2-20261025" alt="WN3 · 历史版本" height="32"></a>
-  <a href="https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WN9.md"><img src="https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/version-wn9.svg?v=WNX-L2-20261025" alt="WN9 · 历史测试版" height="32"></a>
+  <a href="https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WNX-L5.3.md"><img src="https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/version-wnx-l5.3.svg" alt="WNX-L5.3 · 当前版本" height="32"></a>
+  <a href="https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WNX-L5.2.md"><img src="https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/version-wnx-l5.2.svg" alt="WNX-L5.2 · 历史版本" height="32"></a>
+  <a href="https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WN3.md"><img src="https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/version-wn3.svg" alt="WN3 · 历史版本" height="32"></a>
 </p>
 
-**适用机型：RICOH GR II；配套软件：FRAME 1.0.9（110）。iOS 110 先内测，公测保留 1.0.7（108）。**
+**WNX-L5.3 固件 · FRAME 1.0.12（158）**。iOS 通过原 TestFlight 公测链接分发，可用版本以 TestFlight 为准。
 
-## WNX-L3 新增功能与修复
+## WNX-L5.3 固件更新
 
-这是稳定版。
+- 在「版本信息」按右键进入全屏仪表盘，按上下键浏览滤镜、DISP 翻页、左键退出。
+- 页面保存在机身内部，断开手机、取出 SD 卡或重启后仍可显示。
+- 新增功能的界面文字跟随机身语言，支持简体中文、英文和繁体中文。
 
-- **机内滤镜管理**：通过 App 隐藏、恢复和排序原生滤镜；保留“自定”子菜单，主列表与自定列表分别排序。排序使用固定滤镜编号，参数、保存记录和导入槽位保持原有归属。
-- **更多机内水印**：新增拍立得；相机外框采用上方外框、下方原图的拼接方式，适配自定比例。照片完整保留，外框屏幕按比例填充；极端比例补白，改善颜色边缘错位。
-- **RAW 编辑与确认**：修复负片／自定滤镜预览和保存有时不生效、RAW 编辑后回放名称错误，以及内置水印按 OK 有时无响应。
-- **处理速度**：合并 H1 高光溢出处理优化，复用水印缩放与编码缓冲；启动流程和预读量保持当前验证布局。
-- **各端软件同步**：Android、Apple Silicon Mac、Intel Mac、Windows 更新至 FRAME 1.0.9（110），同步滤镜排序、隐藏／恢复及完整机内水印选项。iOS 1.0.9（110）先进行 TestFlight 内部测试；公开测试入口继续提供现有公测版本。
+## 下载
+
+| 平台 | 下载 | 要求 |
+| :-- | :-- | :-- |
+| GR II固件 | [FRAME-GR2-WNX-L5.3-Firmware.zip](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/FRAME-GR2-WNX-L5.3-Firmware.zip) · [原始固件](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/rg2_v003.frm) | RICOH GR II |
+| Android通用版 | [FRAME-Android-1.0.12-158.apk](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/FRAME-Android-1.0.12-158.apk) | Android 8.0及以上 |
+| Android ARM64 | [FRAME-Android-arm64-1.0.12-158.apk](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/FRAME-Android-arm64-1.0.12-158.apk) | 可选较小安装包 |
+| Mac · Apple Silicon | [FRAME-macOS-1.0.12-158-arm64.dmg](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/FRAME-macOS-1.0.12-158-arm64.dmg) | macOS 13及以上 |
+| Mac · Intel | [FRAME-macOS-1.0.12-158-x64.dmg](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/FRAME-macOS-1.0.12-158-x64.dmg) | macOS 13及以上 |
+| Windows安装版 | [FRAME-Windows-1.0.12-158-Setup.exe](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/FRAME-Windows-1.0.12-158-Setup.exe) | Windows 10/11 x64 |
+| Windows便携版 | [FRAME-Windows-x64-1.0.12-158.zip](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/FRAME-Windows-x64-1.0.12-158.zip) | 完整解压后运行 |
+| iPhone / iPad | [TestFlight公测](https://testflight.apple.com/join/UHu8JxZn) · 查看可用公测版本 | iOS / iPadOS 16及以上 |
+
+[GitHub发行版](https://github.com/Lyle-xub/FRAME-GR2/releases/tag/v1.0.12) · [GitCode国内下载](https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/v1.0.12) · [文件 SHA-256 校验](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/SHA256SUMS.txt)
 
 ## WNX 相对 WN3 的新增功能
 
@@ -48,14 +59,12 @@
 - **多平台**：Android、Apple Silicon Mac、Intel Mac、Windows、iPhone / iPad 使用一致的功能分组。
 - **统一反馈**：浮层进度与结果提示，减少旧连接和后台任务对新操作的干扰。
 
-[WNX-L3 固件包](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.6/FRAME-GR2-WNX-L3-Firmware.zip) · [原始固件文件](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.6/rg2_v003.frm) · [校验清单](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.6/SHA256SUMS.txt)
-
 ## 安装与使用
 
-首次安装 FRAME 前，先按理光官方说明确认 GR II 已更新至官方 3.00；升级文件保持 `rg2_v003.frm` 文件名。具体步骤可查看 [WN3 历史页面中的正常更新教程](https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WN3.md#正常更新教程)，其中“FRAME 固件”请使用本页 WNX 文件。
+安装固件后，在机身「版本信息」按右键进入仪表盘。连接相机 Wi-Fi，在 FRAME 的「相机 → 页面编辑」中选择模板，点「确认添加」后继续编辑，点「同步」写入机身。
 
-Mac 两种架构的安装包均已签名、公证并包含运行库。Windows 便携版须完整解压后运行。iOS 1.0.9（110）先进行 TestFlight 内部测试；公开测试入口继续提供 1.0.7（108）。[加入 TestFlight 公测](https://testflight.apple.com/join/UHu8JxZn)。
+本固件仅适用于 RICOH GR II。首次安装前请按理光官方说明确认机身已更新至官方 3.00，升级文件保留原名 `rg2_v003.frm`。这是非官方固件，已完成模拟验证，尚未完成实机刷写验证。升级前请备份照片并充满电，升级过程中切勿断电或取卡。
 
-## WNX-L2
+Mac 按芯片架构选择安装包。Windows 可直接运行安装版，或完整解压便携版后运行 `FRAME.exe`。iOS 请通过 TestFlight 查看可用构建。
 
-这是稳定版
+[图文更新教程](https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WN3.md#正常更新教程)

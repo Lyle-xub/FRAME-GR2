@@ -1,10 +1,10 @@
 ![FRAME WNX-L5.2 更新总览](https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/frame-wnx-l5.2-hero.png)
 
-# FRAME · WNX-L5.2
+# FRAME · WNX-L5.2（历史版本）
 
 <p align="center">
-  <a href="https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WNX-L5.2.md"><img src="https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/version-wnx-l5.2.svg" alt="WNX-L5.2 · 当前版本" height="32"></a>
-  <a href="https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WNX.md"><img src="https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/version-wnx-l3.svg" alt="WNX-L3 · 历史版本" height="32"></a>
+  <a href="https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WNX-L5.3.md"><img src="https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/version-wnx-l5.3.svg" alt="WNX-L5.3 · 当前版本" height="32"></a>
+  <a href="https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WNX-L5.2.md"><img src="https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/version-wnx-l5.2.svg" alt="WNX-L5.2 · 历史版本" height="32"></a>
   <a href="https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WN3.md"><img src="https://raw.githubusercontent.com/Lyle-xub/FRAME-GR2/main/docs/assets/version-wn3.svg" alt="WN3 · 历史版本" height="32"></a>
 </p>
 
@@ -25,7 +25,7 @@
 
 [GitHub发行版](https://github.com/Lyle-xub/FRAME-GR2/releases/tag/v1.0.11) · [GitCode国内下载](https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/v1.0.11) · [软件 SHA-256 校验](https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/SHA256SUMS.txt)
 
-## WNX-L5.2：相对 WNX-L3 新增功能
+## WNX-L5.2 新增功能
 
 - **Live Photo 拍摄与回放**：支持机身按键短按或长按拍摄照片与配套短片，回放中显示 Live 标记；新版 App 可独立发起拍摄，无需重新绑定按键。
 - **电子管日期水印**：新增电子管风格的拍摄日期／时间，并优化样式选择和确认。
@@ -67,9 +67,9 @@ GR II固件包内文件名为 `rg2_v003.frm`；首次安装FRAME前请确认相�
 <p align="center"><sub>使用对应 App 扫码；也可点击图片保存后识别。感谢每一份支持。</sub></p>
 
 
-## 历史版本
+## 其他版本
 
-- [WNX-L3与配套110](https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WNX.md)
+- [WNX-L5.3 与 FRAME 1.0.12（158）](https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WNX-L5.3.md)
 - [WN3历史版本](https://github.com/Lyle-xub/FRAME-GR2/blob/main/docs/versions/WN3.md)
 
 FRAME为独立扩展项目，不代表理光官方发布。胶片与相机商标归各自权利人所有。

@@ -1,99 +1,99 @@
 {
   "schema": 1,
   "channel": "stable",
-  "publishedAt": "2026-12-18T19:31:24.408263+08:00",
+  "publishedAt": "2026-12-21T01:59:33+08:00",
   "platforms": {
     "android": {
-      "version": "1.0.11",
-      "build": 157,
+      "version": "1.0.12",
+      "build": 158,
       "installable": true,
-      "filename": "FRAME-Android-1.0.11-157.apk",
-      "sha256": "496aa9468fff71b0d1a220d050c1bf54c6490b3c8ae0c3c348c6e2b27a518093",
-      "size": 234334495,
-      "notes": "- 加快相机连接，已识别的功能可先使用。\n- 加快照片目录和缩略图加载，拍摄日期与 Live Photo 标记在后台补全。\n- 优化 Live Photo 导出校验，避免误存为普通视频。\n- 新增连接和照片加载耗时记录，方便排查问题。",
+      "filename": "FRAME-Android-1.0.12-158.apk",
+      "sha256": "9c847dd68743790cc80e2b117dc4eee79252fe04a192b6fa65eb558e8b07e47c",
+      "size": 235689733,
+      "notes": "- 新增「页面编辑」，可添加页面、拖动组件、调整大小和排列顺序。\n- 新增摄影师名片、待办清单、配方速查和点阵时钟等模板。\n- 支持通过 Wi-Fi 读回和同步机内页面，可为每款滤镜单独设置点阵图案。\n- 选择模板后可先预览，确认添加后再编辑和同步。",
       "downloads": [
         {
           "label": "GitCode 下载",
-          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.11/FRAME-Android-1.0.11-157.apk"
+          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.12/FRAME-Android-1.0.12-158.apk"
         },
         {
           "label": "GitHub 下载",
-          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-Android-1.0.11-157.apk"
+          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/FRAME-Android-1.0.12-158.apk"
         }
       ]
     },
     "macos-arm64": {
-      "version": "1.0.11",
-      "build": 157,
+      "version": "1.0.12",
+      "build": 158,
       "installable": true,
-      "filename": "FRAME-macOS-1.0.11-157-arm64.dmg",
-      "sha256": "e5e1dd5ce14ecaa466d47d43ef8795e498f244e13a5a986ac4bbf1b21e6f1314",
-      "size": 209199996,
-      "notes": "- 加快相机连接，已识别的功能可先使用。\n- 加快照片目录和缩略图加载，拍摄日期与 Live Photo 标记在后台补全。\n- 优化 Live Photo 导出校验，避免误存为普通视频。\n- 新增连接和照片加载耗时记录，方便排查问题。",
+      "filename": "FRAME-macOS-1.0.12-158-arm64.dmg",
+      "sha256": "851afc5a7f52a0c1e885bee580d40e8255a78c30bf2d2de97aae08ac4eb6e481",
+      "size": 210165615,
+      "notes": "- 新增「页面编辑」，可添加页面、拖动组件、调整大小和排列顺序。\n- 新增摄影师名片、待办清单、配方速查和点阵时钟等模板。\n- 支持通过 Wi-Fi 读回和同步机内页面，可为每款滤镜单独设置点阵图案。\n- 选择模板后可先预览，确认添加后再编辑和同步。",
       "downloads": [
         {
           "label": "GitCode 下载",
-          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.11/FRAME-macOS-1.0.11-157-arm64.dmg"
+          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.12/FRAME-macOS-1.0.12-158-arm64.dmg"
         },
         {
           "label": "GitHub 下载",
-          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-macOS-1.0.11-157-arm64.dmg"
+          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/FRAME-macOS-1.0.12-158-arm64.dmg"
         }
       ]
     },
     "windows-x64": {
-      "version": "1.0.11",
-      "build": 157,
+      "version": "1.0.12",
+      "build": 158,
       "installable": true,
-      "filename": "FRAME-Windows-1.0.11-157-Setup.exe",
-      "sha256": "442161f2710ff4b432be6a51c01b800ae76e8cc110fefa891b0b7f4b17b95254",
-      "size": 215290300,
-      "notes": "- 加快相机连接，已识别的功能可先使用。\n- 加快照片目录和缩略图加载，拍摄日期与 Live Photo 标记在后台补全。\n- 优化 Live Photo 导出校验，避免误存为普通视频。\n- 新增连接和照片加载耗时记录，方便排查问题。",
+      "filename": "FRAME-Windows-1.0.12-158-Setup.exe",
+      "sha256": "3ad7a312530edb9ebd41c425b517dfbf9ee7f7f2aea58b76204071e42311aaf7",
+      "size": 216188427,
+      "notes": "- 新增「页面编辑」，可添加页面、拖动组件、调整大小和排列顺序。\n- 新增摄影师名片、待办清单、配方速查和点阵时钟等模板。\n- 支持通过 Wi-Fi 读回和同步机内页面，可为每款滤镜单独设置点阵图案。\n- 选择模板后可先预览，确认添加后再编辑和同步。",
       "downloads": [
         {
           "label": "GitCode 下载",
-          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.11/FRAME-Windows-1.0.11-157-Setup.exe"
+          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.12/FRAME-Windows-1.0.12-158-Setup.exe"
         },
         {
           "label": "GitHub 下载",
-          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-Windows-1.0.11-157-Setup.exe"
+          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/FRAME-Windows-1.0.12-158-Setup.exe"
         }
       ]
     },
     "ios": {
-      "version": "1.0.11",
-      "build": 157,
+      "version": "1.0.12",
+      "build": 158,
       "installable": false,
-      "message": "iOS请通过原TestFlight公测链接查看可用版本：https://testflight.apple.com/join/UHu8JxZn",
-      "notes": "- 加快相机连接，已识别的功能可先使用。\n- 加快照片目录和缩略图加载，拍摄日期与 Live Photo 标记在后台补全。\n- 优化 Live Photo 导出校验，避免误存为普通视频。\n- 改善 iOS 滤镜拟合的稳定性，支持中断后恢复。\n- 新增连接和照片加载耗时记录，方便排查问题。",
+      "message": "请通过 TestFlight 查看当前可用的公测版本。https://testflight.apple.com/join/UHu8JxZn",
+      "notes": "- 新增「页面编辑」，可添加页面、拖动组件、调整大小和排列顺序。\n- 新增摄影师名片、待办清单、配方速查和点阵时钟等模板。\n- 支持通过 Wi-Fi 读回和同步机内页面，可为每款滤镜单独设置点阵图案。\n- 选择模板后可先预览，确认添加后再编辑和同步。",
       "downloads": [],
       "filename": null,
       "sha256": null,
       "size": null
     },
     "macos-x64": {
-      "version": "1.0.11",
-      "build": 157,
+      "version": "1.0.12",
+      "build": 158,
       "installable": true,
-      "filename": "FRAME-macOS-1.0.11-157-x64.dmg",
-      "sha256": "c8edacfebb992e1904c5d34056312ea32274d6c2e7e45b083b5de8cb534a2c62",
-      "size": 242059952,
-      "notes": "- 加快相机连接，已识别的功能可先使用。\n- 加快照片目录和缩略图加载，拍摄日期与 Live Photo 标记在后台补全。\n- 优化 Live Photo 导出校验，避免误存为普通视频。\n- 新增连接和照片加载耗时记录，方便排查问题。",
+      "filename": "FRAME-macOS-1.0.12-158-x64.dmg",
+      "sha256": "77544fb2ae874663fd5c542db81ed60adfa46c7016488bb257a931690f500bab",
+      "size": 243026133,
+      "notes": "- 新增「页面编辑」，可添加页面、拖动组件、调整大小和排列顺序。\n- 新增摄影师名片、待办清单、配方速查和点阵时钟等模板。\n- 支持通过 Wi-Fi 读回和同步机内页面，可为每款滤镜单独设置点阵图案。\n- 选择模板后可先预览，确认添加后再编辑和同步。",
       "downloads": [
         {
           "label": "GitCode 下载",
-          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.11/FRAME-macOS-1.0.11-157-x64.dmg"
+          "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.12/FRAME-macOS-1.0.12-158-x64.dmg"
         },
         {
           "label": "GitHub 下载",
-          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.11/FRAME-macOS-1.0.11-157-x64.dmg"
+          "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/FRAME-macOS-1.0.12-158-x64.dmg"
         }
       ]
     }
   },
   "firmware": {
-    "id": "WNX-L5.2",
-    "name": "WNX-L5.2",
+    "id": "WNX-L5.3",
+    "name": "WNX-L5.3",
     "models": [
       "RICOH GR II",
       "GR II",
@@ -120,20 +120,21 @@
       "WNX-L3",
       "WNX-L4",
       "WNX-L5",
-      "WNX-L5.1"
+      "WNX-L5.1",
+      "WNX-L5.2"
     ],
     "filename": "rg2_v003.frm",
-    "sha256": "96fab3eb1d2ffc59f7d1c302670679f5aec3cdee33cf0a796bfe0c8e090823a8",
+    "sha256": "077646f5c748fe9a85db5504e8d52f30a225bb5dc60e952b2600d4de218f640b",
     "size": 14980524,
-    "notes": "- Live Photo 拍摄与回放：支持机身按键短按或长按拍摄照片与配套短片，回放中显示 Live 标记；新版 App 可独立发起拍摄，无需重新绑定按键。\n- 电子管日期水印：新增电子管风格的拍摄日期／时间，并优化样式选择和确认。\n- 水印左右位置：原有三槽自定水印增加各槽独立的左右位置调节。\n- GR II 相机外框：更新相机背部外框素材及屏幕区域布局。\n- 自定滤镜读回与调参：新版 App 可读取当前自定滤镜的实际基础颜色及菜单参数，按 IMAGE 分组保存、读回参数，并确认机身滤镜切换结果。\n- 实时取景状态：向新版 App 提供画幅、自定义比例、裁切及 Shift 左右区域等读数，兼容原有状态读取方式。\n\nLive 回放可左右直接切图并减少等待，修复删除切到 Live、MENU/方向键及多图播放问题；支持各 MY 档位独立绑定 Live 和拍摄参数恢复。\n\n- 全照片格式 Live 拍摄：RAW、RAW+JPEG 与 L/M/S/XS JPEG 均可用机身已绑定按键或 App 拍摄 Live；拍摄后恢复原格式及当前参数，支持各 MY 档位独立绑定。\n- 原生日期／时间水印修复：修复裁切画面中的数字和冒号字模错位，覆盖常用及自定义比例。\n",
+    "notes": "- 在「版本信息」按右键进入全屏仪表盘，按上下键浏览滤镜、DISP 翻页、左键退出。\n- 页面保存在机身内部，断开手机、取出 SD 卡或重启后仍可显示。\n- 新增功能的界面文字跟随机身语言，支持简体中文、英文和繁体中文。",
     "downloads": [
       {
         "label": "GitCode 下载",
-        "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.10/rg2_v003.frm"
+        "url": "https://gitcode.com/gcw_5N7kwGjx/FRAME-GR2/releases/download/v1.0.12/rg2_v003.frm"
       },
       {
         "label": "GitHub 下载",
-        "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.10/rg2_v003.frm"
+        "url": "https://github.com/Lyle-xub/FRAME-GR2/releases/download/v1.0.12/rg2_v003.frm"
       }
     ]
   }
